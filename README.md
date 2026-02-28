@@ -12,27 +12,35 @@ A clean and well-configured Python project template for homework assignments. Th
 
 ## Initial Setup
 
+### ⚠️ Important: Use cmd or PowerShell on Windows (NOT bash)
+
+If you're on Windows, open **cmd** or **PowerShell** terminal (not Git Bash), as bash often doesn't have access to Python/pip.
+
 ### 1. Create Virtual Environment
 
-```bash
+```cmd
 python -m venv .venv
 ```
 
 ### 2. Activate Virtual Environment
 
-**Windows:**
-```bash
-.venv/Scripts/activate
+**Windows (cmd or PowerShell):**
+
+```cmd
+.venv\Scripts\activate
 ```
 
 **Mac/Linux:**
+
 ```bash
 source .venv/bin/activate
 ```
 
+✅ **Success indicator:** You should see `(.venv)` at the beginning of your terminal prompt after activation.
+
 ### 3. Install Dependencies
 
-```bash
+```cmd
 pip install -r requirements.txt
 ```
 
@@ -43,14 +51,15 @@ pip install -r requirements.txt
 1. Open this project in VS Code
 2. Ensure your virtual environment is activated
 3. Create task files for your homework:
-   - `task_1.py`
-   - `task_2.py`
-   - `task_3.py`
-   - etc.
+    - `task_1.py`
+    - `task_2.py`
+    - `task_3.py`
+    - etc.
 
 ### Auto-Formatting
 
 Code formatting is configured to run automatically on save:
+
 - Uses **Black** formatter
 - Max line length: 88 characters
 - Tab size: 4 spaces
@@ -80,6 +89,7 @@ simple-py-hw-template/
 - The `.venv/` directory is included in `.gitignore` and will not be committed to git
 - Always activate your virtual environment before working on assignments
 - All dependencies are installed locally in the virtual environment
+  (or `black task_1.py` for specific file)
 
 ## Tips
 
